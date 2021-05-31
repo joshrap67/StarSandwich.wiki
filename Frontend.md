@@ -1,0 +1,1 @@
+The frontend for Star Sandwich is remarkably simple - it doesn't really warrant a whole wiki since most of the code is self documenting. The biggest challenge was just ensuring the layouts all worked on different screen sizes.
