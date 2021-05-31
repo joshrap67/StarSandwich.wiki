@@ -2,4 +2,4 @@ Star Sandwich's backend is a Node.js (14) API running on AWS lambda (routed via 
 
 MongoDB is used to host the data. The free tier is sufficient since there is no user data stored and only the database of the stars which is unchanging.
 
-* [Architecture](https://github.com/joshrap67/StadSandwich/wiki/Architecture)
+* [Architecture](https://github.com/joshrap67/StarSandwich/wiki/Architecture)
