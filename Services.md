@@ -1,0 +1,8 @@
+There are currently only two services worth mentioning.
+## Star Service
+The star service must first convert a latitude and longitude to two sets of right ascension and declination. For the above RA and dec, the declination is simply the observer's latitude. The right ascension is obtained by determining the mean sidereal time at Greenwich, and then adding the longitude. For below the observer, the latitude is simply the inverse of the observer's latitude. For the right ascension, the [antipode](https://en.wikipedia.org/wiki/Antipodes) longitude is found and then similarly added to the mean sidereal time at Greenwich.
+
+If for some reason the repository returns an empty list of star candidates, the service will return null for that star.
+
+## Optimal Star Service
+This service uses a simple algorithm to determine what star to pick since the star repository often will return a multitude of stars in a given region. First the stars are sorted according to how close they are to the right ascension, declination of the zenith/nadir (closer the star, the higher the index). Each star then starts off with a score at its index in the list. More points are awarded for the star such as whether it is a binary system, or whether it is visible to the naked eye. The star with the highest score is selected. Note that any named star (only about 147 out of 100,000 stars) is going to automatically be picked.
