@@ -12,7 +12,7 @@ The script loops through each point in the database. From each point, it is dete
 
 ![Picture1](https://user-images.githubusercontent.com/36081235/120225624-90890c80-c213-11eb-87fb-5eca053abe98.jpg)
 
-You can imagine those dotted vertical lines as the range that my query will be looking for. So the effective range is that oval that connects the lines. Thus one single star should always encompass 6 different rectangles in the sky (note for edge cases the rectangle is just thrown out out if its out of bounds for the values for either right ascension or declination).
+You can imagine those dotted vertical lines as the range that my query will be looking for. So the effective range is that oval that connects the lines. Thus one single star should always encompass 9 different rectangles in the sky (note for edge cases the rectangle is just thrown out out if its out of bounds for the values for either right ascension or declination).
 
 Once every point has been processed, the 3D array is looped through and if a point on the grid has an empty list, that means that section in the sky does not have any stars from my database.
 
